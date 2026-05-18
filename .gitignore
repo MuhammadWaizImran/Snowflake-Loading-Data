@@ -1,0 +1,27 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials/
+secrets/
+.aws/
+.snowflake/
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local outputs
+output/
+logs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
